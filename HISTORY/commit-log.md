@@ -5,3 +5,4 @@
 - [2025-09-03 13:35] Refactor services
 - [2025-09-03 21:04] Add responsive fixes
 - [2025-09-05 09:38] Add comments to DbSeeder
+- [2025-09-05 10:36] Fix seed data
