@@ -7,3 +7,4 @@
 - [2025-09-05 09:38] Add comments to DbSeeder
 - [2025-09-05 10:36] Fix seed data
 - [2025-09-06 11:29] Add unit tests for cart
+- [2025-09-06 19:30] Refactor services
