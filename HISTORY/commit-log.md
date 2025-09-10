@@ -12,3 +12,4 @@
 - [2025-09-07 19:46] Improve error handling
 - [2025-09-09 12:45] Fix stock update logic
 - [2025-09-10 03:55] Update README
+- [2025-09-10 16:37] Add unit tests for cart
