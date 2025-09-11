@@ -15,3 +15,4 @@
 - [2025-09-10 16:37] Add unit tests for cart
 - [2025-09-10 18:46] Add validation messages
 - [2025-09-10 19:21] Update seed admin credentials
+- [2025-09-11 06:28] Add logging
