@@ -16,3 +16,4 @@
 - [2025-09-10 18:46] Add validation messages
 - [2025-09-10 19:21] Update seed admin credentials
 - [2025-09-11 06:28] Add logging
+- [2025-09-13 00:34] Optimize queries
