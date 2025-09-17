@@ -21,3 +21,4 @@
 - [2025-09-13 14:22] Update sample data
 - [2025-09-13 18:02] Add order status update
 - [2025-09-14 02:03] Improve error handling
+- [2025-09-17 09:59] Add localization placeholder
