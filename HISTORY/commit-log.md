@@ -24,3 +24,4 @@
 - [2025-09-17 09:59] Add localization placeholder
 - [2025-09-19 13:33] Refactor startup configuration
 - [2025-09-19 23:37] Seed sample data
+- [2025-09-20 14:50] Add comments to DbSeeder
