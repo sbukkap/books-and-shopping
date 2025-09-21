@@ -25,3 +25,4 @@
 - [2025-09-19 13:33] Refactor startup configuration
 - [2025-09-19 23:37] Seed sample data
 - [2025-09-20 14:50] Add comments to DbSeeder
+- [2025-09-21 05:08] Improve layout header
