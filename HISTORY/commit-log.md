@@ -27,3 +27,4 @@
 - [2025-09-20 14:50] Add comments to DbSeeder
 - [2025-09-21 05:08] Improve layout header
 - [2025-09-22 01:50] Improve checkout validation
+- [2025-09-23 04:17] Add logging
