@@ -29,3 +29,4 @@
 - [2025-09-22 01:50] Improve checkout validation
 - [2025-09-23 04:17] Add logging
 - [2025-09-23 19:43] Improve layout header
+- [2025-09-24 04:43] Add admin dashboard counts
