@@ -30,3 +30,4 @@
 - [2025-09-23 04:17] Add logging
 - [2025-09-23 19:43] Improve layout header
 - [2025-09-24 04:43] Add admin dashboard counts
+- [2025-09-27 09:03] Fix date parsing
