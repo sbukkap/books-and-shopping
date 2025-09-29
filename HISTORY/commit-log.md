@@ -31,3 +31,4 @@
 - [2025-09-23 19:43] Improve layout header
 - [2025-09-24 04:43] Add admin dashboard counts
 - [2025-09-27 09:03] Fix date parsing
+- [2025-09-29 05:38] Improve sorting options
