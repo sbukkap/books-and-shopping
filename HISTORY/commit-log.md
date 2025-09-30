@@ -32,3 +32,4 @@
 - [2025-09-24 04:43] Add admin dashboard counts
 - [2025-09-27 09:03] Fix date parsing
 - [2025-09-29 05:38] Improve sorting options
+- [2025-09-30 01:04] Add report endpoint
