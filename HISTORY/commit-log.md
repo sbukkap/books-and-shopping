@@ -33,3 +33,4 @@
 - [2025-09-27 09:03] Fix date parsing
 - [2025-09-29 05:38] Improve sorting options
 - [2025-09-30 01:04] Add report endpoint
+- [2025-09-30 08:26] Add genre management
