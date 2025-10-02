@@ -35,3 +35,4 @@
 - [2025-09-30 01:04] Add report endpoint
 - [2025-09-30 08:26] Add genre management
 - [2025-09-30 14:04] Add report endpoint
+- [2025-10-01 22:38] Fix role seeding
