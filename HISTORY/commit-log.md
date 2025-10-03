@@ -38,3 +38,4 @@
 - [2025-10-01 22:38] Fix role seeding
 - [2025-10-02 15:39] Update CSRF handling
 - [2025-10-03 02:53] Improve error handling
+- [2025-10-03 09:50] Add report endpoint
