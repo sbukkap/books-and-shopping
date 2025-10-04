@@ -40,3 +40,4 @@
 - [2025-10-03 02:53] Improve error handling
 - [2025-10-03 09:50] Add report endpoint
 - [2025-10-03 16:38] Fix role seeding
+- [2025-10-04 15:29] Improve error handling
