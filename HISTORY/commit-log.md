@@ -46,3 +46,4 @@
 - [2025-10-05 08:29] Fix CSS spacing
 - [2025-10-05 08:33] Add validation messages
 - [2025-10-05 20:05] Update styles
+- [2025-10-05 21:18] Update CSRF handling
