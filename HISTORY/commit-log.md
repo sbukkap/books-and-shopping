@@ -48,3 +48,4 @@
 - [2025-10-05 20:05] Update styles
 - [2025-10-05 21:18] Update CSRF handling
 - [2025-10-06 03:04] Fix null ref in HomeController
+- [2025-10-07 07:22] Refactor services
