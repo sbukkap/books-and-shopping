@@ -50,3 +50,4 @@
 - [2025-10-06 03:04] Fix null ref in HomeController
 - [2025-10-07 07:22] Refactor services
 - [2025-10-08 22:29] Add stock display
+- [2025-10-09 07:49] Add order status update
