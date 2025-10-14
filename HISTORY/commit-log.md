@@ -55,3 +55,4 @@
 - [2025-10-11 20:19] Update README
 - [2025-10-13 04:59] Add DTO mapping
 - [2025-10-13 19:23] Update migrations
+- [2025-10-13 22:55] Update migrations
