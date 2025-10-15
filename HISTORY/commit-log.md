@@ -57,3 +57,4 @@
 - [2025-10-13 19:23] Update migrations
 - [2025-10-13 22:55] Update migrations
 - [2025-10-14 03:56] Fix date parsing
+- [2025-10-15 07:00] Add genre management
