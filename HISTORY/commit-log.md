@@ -59,3 +59,4 @@
 - [2025-10-14 03:56] Fix date parsing
 - [2025-10-15 07:00] Add genre management
 - [2025-10-17 06:44] Add data annotations
+- [2025-10-17 14:56] Refactor CartRepository
