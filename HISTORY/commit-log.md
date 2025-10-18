@@ -60,3 +60,4 @@
 - [2025-10-15 07:00] Add genre management
 - [2025-10-17 06:44] Add data annotations
 - [2025-10-17 14:56] Refactor CartRepository
+- [2025-10-18 17:26] Optimize queries
