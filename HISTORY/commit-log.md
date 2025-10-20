@@ -64,3 +64,4 @@
 - [2025-10-18 22:53] Fix view model mismatch
 - [2025-10-19 00:04] Improve error handling
 - [2025-10-19 09:36] Update BookController actions
+- [2025-10-20 07:56] Fix routing bug
