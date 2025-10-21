@@ -67,3 +67,4 @@
 - [2025-10-20 07:56] Fix routing bug
 - [2025-10-20 14:42] Fix view model mismatch
 - [2025-10-21 01:57] Add report endpoint
+- [2025-10-21 17:02] Add logging
