@@ -69,3 +69,4 @@
 - [2025-10-21 01:57] Add report endpoint
 - [2025-10-21 17:02] Add logging
 - [2025-10-21 23:11] Refactor repository interfaces
+- [2025-10-23 05:45] Refactor startup configuration
