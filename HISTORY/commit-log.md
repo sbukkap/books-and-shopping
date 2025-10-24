@@ -71,3 +71,4 @@
 - [2025-10-21 23:11] Refactor repository interfaces
 - [2025-10-23 05:45] Refactor startup configuration
 - [2025-10-23 22:45] Update model annotations
+- [2025-10-24 19:59] Update migrations
