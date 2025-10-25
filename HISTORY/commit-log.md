@@ -72,3 +72,4 @@
 - [2025-10-23 05:45] Refactor startup configuration
 - [2025-10-23 22:45] Update model annotations
 - [2025-10-24 19:59] Update migrations
+- [2025-10-25 02:13] Fix image path
