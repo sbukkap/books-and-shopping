@@ -74,3 +74,4 @@
 - [2025-10-24 19:59] Update migrations
 - [2025-10-25 02:13] Fix image path
 - [2025-10-25 03:36] Improve order confirmation
+- [2025-10-26 04:00] Refactor services
