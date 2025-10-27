@@ -76,3 +76,4 @@
 - [2025-10-25 03:36] Improve order confirmation
 - [2025-10-26 04:00] Refactor services
 - [2025-10-27 13:47] Improve pagination
+- [2025-10-27 14:19] Refactor CartRepository
