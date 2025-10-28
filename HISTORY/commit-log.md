@@ -78,3 +78,4 @@
 - [2025-10-27 13:47] Improve pagination
 - [2025-10-27 14:19] Refactor CartRepository
 - [2025-10-27 19:18] Improve sorting options
+- [2025-10-27 23:42] Update seed admin credentials
