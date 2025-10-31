@@ -80,3 +80,4 @@
 - [2025-10-27 19:18] Improve sorting options
 - [2025-10-27 23:42] Update seed admin credentials
 - [2025-10-28 14:47] Fix seed data
+- [2025-10-31 14:00] Update README
